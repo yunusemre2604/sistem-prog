@@ -5,6 +5,7 @@
  *   1. Dosya doğrulama   (ASCII, erişim, boyut limitleri)
  *   2. Metadata üretimi  (SAU formatına uygun string)
  *   3. Arşiv yazımı      (header + metadata + dosya verileri)
+ 
  *
  * Dışa aktarılan tek fonksiyon: run_archive()
  * Diğer tüm fonksiyonlar statik (modül içi gizli).
